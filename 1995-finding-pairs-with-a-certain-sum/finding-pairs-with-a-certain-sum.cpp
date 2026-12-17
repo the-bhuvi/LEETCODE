@@ -1,8 +1,9 @@
 class FindSumPairs {
+    private:
+    map<int,int>  mp1,mp2;
+    vector<int> nums1,nums2;
 public:
-map<int,int>  mp1;
-map<int,int> mp2;
-vector<int> nums1,nums2;
+
     FindSumPairs(vector<int>& nums1, vector<int>& nums2) {
         
         this->nums1 = nums1;
