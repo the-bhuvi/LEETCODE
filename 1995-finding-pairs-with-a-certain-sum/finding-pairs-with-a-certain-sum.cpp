@@ -1,12 +1,11 @@
 class FindSumPairs {
     private:
-    map<int,int>  mp1,mp2;
-    vector<int> nums1,nums2;
+    unordered_map<int,int>  mp1,mp2;
+    vector<int> nums2;
 public:
 
     FindSumPairs(vector<int>& nums1, vector<int>& nums2) {
         
-        this->nums1 = nums1;
         this->nums2 = nums2;
         for(int x :nums1){
             mp1[x]++;
