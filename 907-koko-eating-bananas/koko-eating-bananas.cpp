@@ -1,9 +1,10 @@
 class Solution {
 public:
     int minEatingSpeed(vector<int>& piles, int h) {
+
         int lt = 0,rt = 1e9+1; 
         while(lt+1 < rt){
-            cout << lt << " " << rt << endl;
+            //cout << lt << " " << rt << endl;
             int mid = (lt+rt)/2;
             //cout <<"mid : "<< mid << endl;
             int hrs = find(piles,mid,h); 
